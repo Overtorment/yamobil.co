@@ -1,0 +1,44 @@
+Privacy Policy
+Tattoo Fonts and yamobil.co
+Effective date: 25 December 2026
+
+This policy covers the Tattoo Fonts app (iPhone, iPad, and Android) and the website at https://yamobil.co. The developer is yaMobil.
+
+Tattoo Fonts lets you type text, pick a font, and export a tattoo sketch. It does not create an account, and it does not send what you type or the sketch you export to us or to any other server.
+
+Information that stays on your device
+
+The phrase you type, the font you pick, and the text size stay in the app on your device. We do not receive them. Closing the app or deleting it removes them from the app. We have no copy to return or delete.
+
+Export
+
+Export runs only when you tap Export and confirm. The app writes a PNG of your sketch onto your device:
+
+- iPhone and iPad: the Photos library. The system permission is only to add that picture. The app does not read the rest of your photos.
+- Android: Pictures/TattooFonts, through the system photo store.
+
+We do not upload that file. Deleting it is done in Photos or your gallery, not in our systems.
+
+Rate this app
+
+Rate this app opens the Apple App Store or Google Play listing in that store's own app. Whatever the store does after that is covered by Apple's or Google's policy, not this one.
+
+What we do not do
+
+We do not collect personal information, usage data, or device identifiers. We do not use analytics, advertising, or tracking. We do not sell or share personal information, because we do not have it. The app does not include an ad or purchase SDK. The fonts are part of the app; picking one does not contact us.
+
+The website
+
+yamobil.co is a static site. It does not use accounts, cookies, or analytics, and it does not ask for personal information.
+
+Children
+
+The app is not directed at children, and it does not knowingly collect personal information from anyone, including children under 13.
+
+Changes
+
+If this policy changes, the new text will replace this file and the effective date above will change. Continued use of the app after that date means you accept the new text.
+
+Contact
+
+Questions about this policy: info at yamobil.co

@@ -1,0 +1,37 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background: #ffffff;
+}
+
+.privacy-link {
+  position: fixed;
+  bottom: 1.5rem;
+  left: 0;
+  right: 0;
+  text-align: center;
+}
+
+.privacy-link a {
+  color: #adb5bd;
+  font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  font-size: 0.8125rem;
+  text-decoration: none;
+}
+
+.privacy-link a:hover,
+.privacy-link a:focus-visible {
+  color: #868e96;
+  text-decoration: underline;
+}
